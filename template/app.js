@@ -27,6 +27,11 @@ app.use([notFoundMiddleware, errorMiddleware]);
 
 const PORT = process.env.PORT || 3000;
 
+if (process.env.DBCONNECT === undefined) {
+    console.log("mongodb uri undefined: process.env.DBCONNECT is undefined!. aborting...!!");
+    process.abort();
+}
+
 const StartServer = async () => {
   try {
     await connectDB(process.env.DBCONNECT).then(() => {
@@ -41,4 +46,3 @@ const StartServer = async () => {
 };
 
 StartServer();
-// hellow

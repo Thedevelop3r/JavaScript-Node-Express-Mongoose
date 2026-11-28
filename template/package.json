@@ -1,13 +1,13 @@
 {
-  "name": "jobs",
+  "name": "node-express-mongoose-template",
   "version": "1.0.0",
-  "description": "",
+  "description": "This is a a template of an implementation of a server in nodejs-express-mongoose.",
   "main": "app.js",
   "scripts": {
     "start": "nodemon app.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["nodejs","express", "expressjs", "mongodb", "mongoose"],
+  "author": "Bilal Amjad",
   "license": "ISC",
   "dependencies": {
     "dotenv": "^8.2.0",
